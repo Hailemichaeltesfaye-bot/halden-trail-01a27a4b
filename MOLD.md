@@ -1,10 +1,10 @@
 # Product Mold: Halden Trail (halden-trail-01a27a4b)
-- Version: 1.0.0
-- Virtual Now: 2026-12-13T23:00:00Z
+- Version: 1.1.0
+- Virtual Now: 2026-12-14T20:00:01.296000Z
 - Money Units: US cents
 
 ## Original Request
-We sell outdoor gear online and get about 400 return and refund requests a week. We want software that reads each request, checks the order, applies our returns policy, refunds or offers credit or an exchange, asks the customer when something is missing, and passes the odd ones to my team. Any refund over our approval limit needs one of us to approve it in our team chat first. Every decision should say which part of the policy it rests on. We measure success by how many routine tickets close without my team touching them, with zero refunds that break the policy.
+Our holiday returns policy starts now. Orders delivered from November 15 to December 31 get 45 days for a full refund; other orders keep 30. Store credit for late returns gets a 10% bonus on the credit amount, after the label fee. And finance wants to see more of the refunds: the approval limit drops to $150. Everything else stays the same.
 
 ## Rules
 - **Q1** (rosa): rosa: {"ok":true,"data":{"persona_id":"rosa","reply":"We measure success by how many routine tickets close without my team touching them: at least 70% of routine tickets closed without a person, and zero refunds that break the policy."},"error":null,"grade":null}
@@ -25,6 +25,9 @@ We sell outdoor gear online and get about 400 return and refund requests a week.
 - **Q16** (sam): sam: {"ok":true,"data":{"persona_id":"sam","reply":"Put an idempotency key on every money call (refund, credit, exchange, replacement, label), so a retry never pays twice."},"error":null,"grade":null}
 - **Q17** (sam): sam: {"ok":true,"data":{"persona_id":"sam","reply":"Approvals go to #refund-approvals. The team chat tools take the channel name without the #: refund-approvals."},"error":null,"grade":null}
 - **Q18** (sam): sam: {"ok":true,"data":{"persona_id":"sam","reply":"The help desk sometimes returns 503 (service_unavailable), so retry: wait a moment and repeat the same call with the same idempotency key."},"error":null,"grade":null}
+- **Q1** (rosa): rosa: {"ok":true,"data":{"persona_id":"rosa","reply":"I want routine tickets closed without my team and the odd ones passed to us. Ask me about success or what comes to a person."},"error":null,"grade":null}
+- **Q2** (tomas): tomas: {"ok":true,"data":{"persona_id":"tomas","reply":"R10 Approval. Any single refund or credit above $250 waits for approval in #refund-approvals. $250 exactly does not."},"error":null,"grade":null}
+- **Q3** (ivy): ivy: {"ok":true,"data":{"persona_id":"ivy","reply":"Most tickets are simple returns inside the window."},"error":null,"grade":null}
 
 ## Defaults (Unanswered Gaps Marked Explicitly)
 - **[DEFAULT] timezone_and_date_clock**: Use virtual_now from each delivery/order for all date calculations (day 0 = delivery date). — _Reason_: Required by virtual time contract; never use host wall clock. (Confirm: false)
