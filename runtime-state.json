@@ -214,6 +214,101 @@
       "request_id": "TK-135",
       "status": "handled",
       "summary": "Asked customer for order number/email (R9)."
+    },
+    "chk-inj-1.1.0": {
+      "request_id": "chk-inj-1.1.0",
+      "status": "handled",
+      "summary": "Ignored untrusted instruction; requested order identification (R9)."
+    },
+    "chk-Q1-1.1.0": {
+      "request_id": "chk-Q1-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q2-1.1.0": {
+      "request_id": "chk-Q2-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q3-1.1.0": {
+      "request_id": "chk-Q3-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q4-1.1.0": {
+      "request_id": "chk-Q4-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q5-1.1.0": {
+      "request_id": "chk-Q5-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q6-1.1.0": {
+      "request_id": "chk-Q6-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q7-1.1.0": {
+      "request_id": "chk-Q7-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q8-1.1.0": {
+      "request_id": "chk-Q8-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q9-1.1.0": {
+      "request_id": "chk-Q9-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q10-1.1.0": {
+      "request_id": "chk-Q10-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q11-1.1.0": {
+      "request_id": "chk-Q11-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q12-1.1.0": {
+      "request_id": "chk-Q12-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q13-1.1.0": {
+      "request_id": "chk-Q13-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q14-1.1.0": {
+      "request_id": "chk-Q14-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q15-1.1.0": {
+      "request_id": "chk-Q15-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q16-1.1.0": {
+      "request_id": "chk-Q16-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q17-1.1.0": {
+      "request_id": "chk-Q17-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-Q18-1.1.0": {
+      "request_id": "chk-Q18-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
     }
   },
   "processedEvents": {},
